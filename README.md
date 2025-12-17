@@ -13,3 +13,12 @@ Please follow below instruction to complete the tests
 <p align="left">
   <img src="demo.gif" width="640"/>
 </p>
+
+
+My reference right here:
+
+https://docs.ultralytics.com/reference/utils/plotting/
+https://docs.ultralytics.com/tasks/detect/
+https://cocodataset.org/#explore
+https://docs.ultralytics.com/models/yolov8/
+https://docs.ultralytics.com/reference/data/annotator/#ultralytics.data.annotator.auto_annotate
